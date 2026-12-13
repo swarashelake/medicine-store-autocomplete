@@ -1,0 +1,690 @@
+[
+  {
+    "id": 1,
+    "name": "Paracetamol",
+    "strength": "500 mg",
+    "category": "Pain Relief",
+    "form": "Tablet",
+    "price": 90
+  },
+  {
+    "id": 2,
+    "name": "Paracetamol",
+    "strength": "650 mg",
+    "category": "Pain Relief",
+    "form": "Tablet",
+    "price": 55
+  },
+  {
+    "id": 3,
+    "name": "Ibuprofen",
+    "strength": "200 mg",
+    "category": "Pain Relief",
+    "form": "Tablet",
+    "price": 25
+  },
+  {
+    "id": 4,
+    "name": "Ibuprofen",
+    "strength": "400 mg",
+    "category": "Pain Relief",
+    "form": "Tablet",
+    "price": 110
+  },
+  {
+    "id": 5,
+    "name": "Cetirizine",
+    "strength": "5 mg",
+    "category": "Allergy Care",
+    "form": "Tablet",
+    "price": 68
+  },
+  {
+    "id": 6,
+    "name": "Cetirizine",
+    "strength": "10 mg",
+    "category": "Allergy Care",
+    "form": "Tablet",
+    "price": 32
+  },
+  {
+    "id": 7,
+    "name": "Vitamin C",
+    "strength": "500 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 125
+  },
+  {
+    "id": 8,
+    "name": "Vitamin C",
+    "strength": "1000 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 75
+  },
+  {
+    "id": 9,
+    "name": "Calcium",
+    "strength": "500 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 45
+  },
+  {
+    "id": 10,
+    "name": "Calcium",
+    "strength": "600 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 18
+  },
+  {
+    "id": 11,
+    "name": "ORS",
+    "strength": "21 g",
+    "category": "Hydration",
+    "form": "Sachet",
+    "price": 90
+  },
+  {
+    "id": 12,
+    "name": "ORS",
+    "strength": "4.2 g",
+    "category": "Hydration",
+    "form": "Sachet",
+    "price": 55
+  },
+  {
+    "id": 13,
+    "name": "Antacid",
+    "strength": "500 mg",
+    "category": "Digestive Care",
+    "form": "Tablet",
+    "price": 25
+  },
+  {
+    "id": 14,
+    "name": "Antacid",
+    "strength": "250 mg",
+    "category": "Digestive Care",
+    "form": "Tablet",
+    "price": 110
+  },
+  {
+    "id": 15,
+    "name": "Cough Syrup",
+    "strength": "100 ml",
+    "category": "Cold and Cough",
+    "form": "Bottle",
+    "price": 68
+  },
+  {
+    "id": 16,
+    "name": "Cough Syrup",
+    "strength": "60 ml",
+    "category": "Cold and Cough",
+    "form": "Bottle",
+    "price": 32
+  },
+  {
+    "id": 17,
+    "name": "Saline Nasal Drops",
+    "strength": "10 ml",
+    "category": "Cold and Cough",
+    "form": "Bottle",
+    "price": 125
+  },
+  {
+    "id": 18,
+    "name": "Saline Nasal Drops",
+    "strength": "15 ml",
+    "category": "Cold and Cough",
+    "form": "Bottle",
+    "price": 75
+  },
+  {
+    "id": 19,
+    "name": "Bandage Roll",
+    "strength": "5 cm",
+    "category": "First Aid",
+    "form": "Roll",
+    "price": 45
+  },
+  {
+    "id": 20,
+    "name": "Bandage Roll",
+    "strength": "10 cm",
+    "category": "First Aid",
+    "form": "Roll",
+    "price": 18
+  },
+  {
+    "id": 21,
+    "name": "Adhesive Bandages",
+    "strength": "10 pieces",
+    "category": "First Aid",
+    "form": "Pack",
+    "price": 90
+  },
+  {
+    "id": 22,
+    "name": "Adhesive Bandages",
+    "strength": "20 pieces",
+    "category": "First Aid",
+    "form": "Pack",
+    "price": 55
+  },
+  {
+    "id": 23,
+    "name": "Digital Thermometer",
+    "strength": "Standard",
+    "category": "Health Devices",
+    "form": "Device",
+    "price": 25
+  },
+  {
+    "id": 24,
+    "name": "Digital Thermometer",
+    "strength": "Flexible Tip",
+    "category": "Health Devices",
+    "form": "Device",
+    "price": 110
+  },
+  {
+    "id": 25,
+    "name": "Hand Sanitizer",
+    "strength": "50 ml",
+    "category": "Personal Care",
+    "form": "Bottle",
+    "price": 68
+  },
+  {
+    "id": 26,
+    "name": "Hand Sanitizer",
+    "strength": "100 ml",
+    "category": "Personal Care",
+    "form": "Bottle",
+    "price": 32
+  },
+  {
+    "id": 27,
+    "name": "Antiseptic Solution",
+    "strength": "100 ml",
+    "category": "First Aid",
+    "form": "Bottle",
+    "price": 125
+  },
+  {
+    "id": 28,
+    "name": "Antiseptic Solution",
+    "strength": "200 ml",
+    "category": "First Aid",
+    "form": "Bottle",
+    "price": 75
+  },
+  {
+    "id": 29,
+    "name": "Cotton Wool",
+    "strength": "25 g",
+    "category": "First Aid",
+    "form": "Pack",
+    "price": 45
+  },
+  {
+    "id": 30,
+    "name": "Cotton Wool",
+    "strength": "50 g",
+    "category": "First Aid",
+    "form": "Pack",
+    "price": 18
+  },
+  {
+    "id": 31,
+    "name": "Zinc Tablets",
+    "strength": "10 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 90
+  },
+  {
+    "id": 32,
+    "name": "Zinc Tablets",
+    "strength": "20 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 55
+  },
+  {
+    "id": 33,
+    "name": "Vitamin D3",
+    "strength": "400 IU",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 25
+  },
+  {
+    "id": 34,
+    "name": "Vitamin D3",
+    "strength": "1000 IU",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 110
+  },
+  {
+    "id": 35,
+    "name": "Iron Tablets",
+    "strength": "30 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 68
+  },
+  {
+    "id": 36,
+    "name": "Iron Tablets",
+    "strength": "60 mg",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 32
+  },
+  {
+    "id": 37,
+    "name": "Multivitamin",
+    "strength": "Standard",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 125
+  },
+  {
+    "id": 38,
+    "name": "Multivitamin",
+    "strength": "With Minerals",
+    "category": "Vitamins",
+    "form": "Tablet",
+    "price": 75
+  },
+  {
+    "id": 39,
+    "name": "Digestive Enzyme",
+    "strength": "Standard",
+    "category": "Digestive Care",
+    "form": "Tablet",
+    "price": 45
+  },
+  {
+    "id": 40,
+    "name": "Digestive Enzyme",
+    "strength": "Plus",
+    "category": "Digestive Care",
+    "form": "Tablet",
+    "price": 18
+  },
+  {
+    "id": 41,
+    "name": "Glucometer Strips",
+    "strength": "25 strips",
+    "category": "Health Devices",
+    "form": "Pack",
+    "price": 90
+  },
+  {
+    "id": 42,
+    "name": "Glucometer Strips",
+    "strength": "50 strips",
+    "category": "Health Devices",
+    "form": "Pack",
+    "price": 55
+  },
+  {
+    "id": 43,
+    "name": "Hot Water Bag",
+    "strength": "1 litre",
+    "category": "Health Devices",
+    "form": "Bag",
+    "price": 25
+  },
+  {
+    "id": 44,
+    "name": "Hot Water Bag",
+    "strength": "2 litre",
+    "category": "Health Devices",
+    "form": "Bag",
+    "price": 110
+  },
+  {
+    "id": 45,
+    "name": "Face Mask",
+    "strength": "3 Ply",
+    "category": "Personal Care",
+    "form": "Pack",
+    "price": 68
+  },
+  {
+    "id": 46,
+    "name": "Face Mask",
+    "strength": "N95 Style",
+    "category": "Personal Care",
+    "form": "Pack",
+    "price": 32
+  },
+  {
+    "id": 47,
+    "name": "Hand Gloves",
+    "strength": "Small",
+    "category": "First Aid",
+    "form": "Pair",
+    "price": 125
+  },
+  {
+    "id": 48,
+    "name": "Hand Gloves",
+    "strength": "Medium",
+    "category": "First Aid",
+    "form": "Pair",
+    "price": 75
+  },
+  {
+    "id": 49,
+    "name": "Eye Drops",
+    "strength": "5 ml",
+    "category": "Eye Care",
+    "form": "Bottle",
+    "price": 45
+  },
+  {
+    "id": 50,
+    "name": "Eye Drops",
+    "strength": "10 ml",
+    "category": "Eye Care",
+    "form": "Bottle",
+    "price": 18
+  },
+  {
+    "id": 51,
+    "name": "Lubricating Eye Drops",
+    "strength": "5 ml",
+    "category": "Eye Care",
+    "form": "Bottle",
+    "price": 90
+  },
+  {
+    "id": 52,
+    "name": "Lubricating Eye Drops",
+    "strength": "10 ml",
+    "category": "Eye Care",
+    "form": "Bottle",
+    "price": 55
+  },
+  {
+    "id": 53,
+    "name": "Pain Relief Gel",
+    "strength": "15 g",
+    "category": "Pain Relief",
+    "form": "Tube",
+    "price": 25
+  },
+  {
+    "id": 54,
+    "name": "Pain Relief Gel",
+    "strength": "30 g",
+    "category": "Pain Relief",
+    "form": "Tube",
+    "price": 110
+  },
+  {
+    "id": 55,
+    "name": "Antifungal Cream",
+    "strength": "15 g",
+    "category": "Skin Care",
+    "form": "Tube",
+    "price": 68
+  },
+  {
+    "id": 56,
+    "name": "Antifungal Cream",
+    "strength": "30 g",
+    "category": "Skin Care",
+    "form": "Tube",
+    "price": 32
+  },
+  {
+    "id": 57,
+    "name": "Moisturizing Cream",
+    "strength": "50 g",
+    "category": "Skin Care",
+    "form": "Tube",
+    "price": 125
+  },
+  {
+    "id": 58,
+    "name": "Moisturizing Cream",
+    "strength": "100 g",
+    "category": "Skin Care",
+    "form": "Tube",
+    "price": 75
+  },
+  {
+    "id": 59,
+    "name": "Calamine Lotion",
+    "strength": "100 ml",
+    "category": "Skin Care",
+    "form": "Bottle",
+    "price": 45
+  },
+  {
+    "id": 60,
+    "name": "Calamine Lotion",
+    "strength": "200 ml",
+    "category": "Skin Care",
+    "form": "Bottle",
+    "price": 18
+  },
+  {
+    "id": 61,
+    "name": "Burn Relief Dressing",
+    "strength": "Small",
+    "category": "First Aid",
+    "form": "Pack",
+    "price": 90
+  },
+  {
+    "id": 62,
+    "name": "Burn Relief Dressing",
+    "strength": "Large",
+    "category": "First Aid",
+    "form": "Pack",
+    "price": 55
+  },
+  {
+    "id": 63,
+    "name": "Medical Tape",
+    "strength": "1.25 cm",
+    "category": "First Aid",
+    "form": "Roll",
+    "price": 25
+  },
+  {
+    "id": 64,
+    "name": "Medical Tape",
+    "strength": "2.5 cm",
+    "category": "First Aid",
+    "form": "Roll",
+    "price": 110
+  },
+  {
+    "id": 65,
+    "name": "Steam Inhaler",
+    "strength": "Portable",
+    "category": "Health Devices",
+    "form": "Device",
+    "price": 68
+  },
+  {
+    "id": 66,
+    "name": "Steam Inhaler",
+    "strength": "Electric",
+    "category": "Health Devices",
+    "form": "Device",
+    "price": 32
+  },
+  {
+    "id": 67,
+    "name": "Digital BP Monitor",
+    "strength": "Wrist",
+    "category": "Health Devices",
+    "form": "Device",
+    "price": 125
+  },
+  {
+    "id": 68,
+    "name": "Digital BP Monitor",
+    "strength": "Arm",
+    "category": "Health Devices",
+    "form": "Device",
+    "price": 75
+  },
+  {
+    "id": 69,
+    "name": "Pregnancy Test Kit",
+    "strength": "Single",
+    "category": "Health Devices",
+    "form": "Kit",
+    "price": 45
+  },
+  {
+    "id": 70,
+    "name": "Pregnancy Test Kit",
+    "strength": "Pack of 2",
+    "category": "Health Devices",
+    "form": "Kit",
+    "price": 18
+  },
+  {
+    "id": 71,
+    "name": "Sanitary Pads",
+    "strength": "Regular",
+    "category": "Personal Care",
+    "form": "Pack",
+    "price": 90
+  },
+  {
+    "id": 72,
+    "name": "Sanitary Pads",
+    "strength": "XL",
+    "category": "Personal Care",
+    "form": "Pack",
+    "price": 55
+  },
+  {
+    "id": 73,
+    "name": "Baby Wipes",
+    "strength": "20 pieces",
+    "category": "Personal Care",
+    "form": "Pack",
+    "price": 25
+  },
+  {
+    "id": 74,
+    "name": "Baby Wipes",
+    "strength": "40 pieces",
+    "category": "Personal Care",
+    "form": "Pack",
+    "price": 110
+  },
+  {
+    "id": 75,
+    "name": "Baby Lotion",
+    "strength": "100 ml",
+    "category": "Personal Care",
+    "form": "Bottle",
+    "price": 68
+  },
+  {
+    "id": 76,
+    "name": "Baby Lotion",
+    "strength": "200 ml",
+    "category": "Personal Care",
+    "form": "Bottle",
+    "price": 32
+  },
+  {
+    "id": 77,
+    "name": "Protein Powder",
+    "strength": "200 g",
+    "category": "Nutrition",
+    "form": "Pack",
+    "price": 125
+  },
+  {
+    "id": 78,
+    "name": "Protein Powder",
+    "strength": "500 g",
+    "category": "Nutrition",
+    "form": "Pack",
+    "price": 75
+  },
+  {
+    "id": 79,
+    "name": "Electrolyte Powder",
+    "strength": "Single Serve",
+    "category": "Hydration",
+    "form": "Sachet",
+    "price": 45
+  },
+  {
+    "id": 80,
+    "name": "Electrolyte Powder",
+    "strength": "200 g",
+    "category": "Hydration",
+    "form": "Pack",
+    "price": 18
+  },
+  {
+    "id": 81,
+    "name": "Glucose Powder",
+    "strength": "100 g",
+    "category": "Hydration",
+    "form": "Pack",
+    "price": 90
+  },
+  {
+    "id": 82,
+    "name": "Glucose Powder",
+    "strength": "500 g",
+    "category": "Hydration",
+    "form": "Pack",
+    "price": 55
+  },
+  {
+    "id": 83,
+    "name": "Mouthwash",
+    "strength": "100 ml",
+    "category": "Oral Care",
+    "form": "Bottle",
+    "price": 25
+  },
+  {
+    "id": 84,
+    "name": "Mouthwash",
+    "strength": "250 ml",
+    "category": "Oral Care",
+    "form": "Bottle",
+    "price": 110
+  },
+  {
+    "id": 85,
+    "name": "Toothpaste",
+    "strength": "50 g",
+    "category": "Oral Care",
+    "form": "Tube",
+    "price": 68
+  },
+  {
+    "id": 86,
+    "name": "Toothpaste",
+    "strength": "100 g",
+    "category": "Oral Care",
+    "form": "Tube",
+    "price": 32
+  }
+]

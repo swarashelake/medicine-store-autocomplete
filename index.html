@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicine Store - Autocomplete Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="Medicine Store home"><span class="logo-icon">+</span> Medicine Store</a>
+    
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="small-heading">WELCOME TO OUR STORE</p>
+      <h1>Search medicines <span>easily.</span></h1>
+      <p class="intro-text">Type a medicine name below to see matching items from our sample catalogue. You can use your keyboard or mouse to select a result.</p>
+    </section>
+
+    <section class="search-card" aria-labelledby="search-heading">
+      <div class="search-title-row">
+        <div>
+          <p class="small-heading">MEDICINE CATALOGUE</p>
+          <h2 id="search-heading">Find a medicine</h2>
+        </div>
+        <span class="count-label" id="catalogue-count">Loading products...</span>
+      </div>
+
+      <label for="medicine-search">Medicine name</label>
+      <div class="search-box">
+        <span class="search-symbol" aria-hidden="true">⌕</span>
+        <input id="medicine-search" type="text" placeholder="For example, Paracetamol"
+          autocomplete="off" role="combobox" aria-autocomplete="list"
+          aria-expanded="false" aria-controls="suggestion-list" aria-activedescendant="">
+        <button id="clear-search" class="clear-button" type="button" aria-label="Clear search" hidden>×</button>
+      </div>
+      <p class="keyboard-help">Type at least 2 letters. Use <kbd>↑</kbd> and <kbd>↓</kbd> to move, <kbd>Enter</kbd> to select and <kbd>Esc</kbd> to close.</p>
+
+      <div id="suggestion-list" class="suggestion-list" role="listbox" aria-label="Medicine suggestions" hidden></div>
+      <p id="search-status" class="status-message" role="status" aria-live="polite">Start typing to search the catalogue.</p>
+    </section>
+
+    <section class="categories">
+      <div class="section-heading">
+        <div><p class="small-heading">QUICK SEARCH</p><h2>Browse by category</h2></div>
+      </div>
+      <div class="category-list">
+        <button class="category-button" data-category="Pain Relief" type="button">Pain Relief</button>
+        <button class="category-button" data-category="Vitamins" type="button">Vitamins</button>
+        <button class="category-button" data-category="First Aid" type="button">First Aid</button>
+        <button class="category-button" data-category="Cold and Cough" type="button">Cold and Cough</button>
+      </div>
+    </section>
+
+    <section id="product-details" class="details-card" aria-live="polite" hidden>
+      <div class="details-heading"><p class="small-heading">SELECTED PRODUCT</p><span class="selected-tag">Selected</span></div>
+      <h2 id="detail-name"></h2>
+      <div class="detail-grid">
+        <p><span>Strength / Size</span><strong id="detail-strength"></strong></p>
+        <p><span>Category</span><strong id="detail-category"></strong></p>
+        <p><span>Form</span><strong id="detail-form"></strong></p>
+        <p><span>Sample price</span><strong id="detail-price"></strong></p>
+      </div>
+    </section>
+
+    <section class="recent-section" id="recent-section" hidden>
+      <div class="section-heading recent-heading">
+        <div><p class="small-heading">SAVED IN THIS BROWSER</p><h2>Recent searches</h2></div>
+        <button id="clear-recent" class="clear-history" type="button">Clear history</button>
+      </div>
+      <div id="recent-list" class="recent-list"></div>
+    </section>
+
+    
+  </main>
+
+  <footer>
+    <p>Medicine Store Autocomplete · HTML · CSS · JavaScript · JSON</p>
+  </footer>
+</body>
+</html>
